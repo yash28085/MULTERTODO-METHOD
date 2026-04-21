@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Multer Todo App
 
 A full-stack Todo application with file upload feature using Multer.
@@ -21,3 +22,6 @@ A full-stack Todo application with file upload feature using Multer.
 
 ## Note
 This project demonstrates file upload handling in Node.js using Multer.
+=======
+# MULTERTODO-METHOD
+>>>>>>> 8ff5789970978c2a544beb29754c30d652599447
